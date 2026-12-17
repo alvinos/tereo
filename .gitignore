@@ -1,0 +1,5 @@
+# Course slides belong to the tutor — keep them out of the public repo.
+learning Materials/
+*.pptx
+.DS_Store
+Thumbs.db
